@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm RubyStone42528 🍃
 
-<!--
-**RubyStone42528/RubyStone42528** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who big on gardening
 
-Here are some ideas to get you started:
+I'm a iOS developer. Small tools, big plans. Writing from Tampere.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Native Croatian, conversational Indonesian
+
+## Quick intro
+
+- 🗣️ Learning Croatian & Bulgarian
+- 🔭 Currently building a game prototype
+- 🌱 Learning Thai and Greek
+
+## Right now
+
+- 📚 Learning C++ and Java
+- 🧪 Exploring side projects
